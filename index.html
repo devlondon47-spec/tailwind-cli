@@ -1,12 +1,91 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./input.css">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UltraGadget Pro | Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* 3D animation on product */
+    .product-3d {
+      perspective: 800px;
+    }
+    .product-card {
+      transform-style: preserve-3d;
+      transition: transform 0.6s ease, box-shadow 0.6s ease;
+    }
+    .product-3d:hover .product-card {
+      transform: rotateY(15deg) rotateX(10deg) scale(1.05);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    }
+  </style>
 </head>
-<body>
-    
+<body class="bg-gradient-to-br from-indigo-900 to-blue-700 text-white font-sans">
+
+  <!-- HEADER -->
+  <header class="bg-gray-900 bg-opacity-70 backdrop-blur-md sticky top-0 z-50 shadow-md">
+    <div class="max-w-7xl mx-auto flex items-center justify-between py-4 px-6">
+      <h1 class="text-2xl font-bold text-indigo-400">UltraGadget</h1>
+      <nav class="space-x-6">
+        <a href="#home" class="hover:text-indigo-300 transition">Home</a>
+        <a href="#products" class="hover:text-indigo-300 transition">Products</a>
+        <a href="#about" class="hover:text-indigo-300 transition">About</a>
+        <a href="#contact" class="hover:text-indigo-300 transition">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO / PRODUCT -->
+  <section id="home" class="flex flex-col md:flex-row items-center justify-center min-h-screen px-6">
+    <div class="product-3d max-w-md w-full mb-10 md:mb-0 md:mr-12">
+      <div class="product-card bg-white text-gray-900 rounded-3xl p-8 shadow-xl cursor-pointer">
+        <img
+          src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQh01aXrW5AnGSiprlbOaMWdxgLC2DBFnCYxMB6cygtPB9IEZkQi5a6bT3wwv1mYgcqhqLqUSjW6VCZAEpxRcRxfTuFu8Vph46GIQDoD7k5N5ncy_7kHGZS"
+          alt="UltraGadget Pro"
+          class="rounded-2xl mb-6"
+        />
+        <h2 class="text-3xl font-bold mb-2">Classmate Pulse 6 Subject Notebook</h2>
+        <p class="mb-6 text-gray-700">The Classmate Pulse 6 Subject Unruled Notebook is a spiral-bound notebook with 300 pages and six subject dividers, ideal for organizing notes for multiple subjects in one place. The pages are unruled, offering creative freedom for sketching, doodling, or mind-mapping in addition to writing. </p>
+        <div class="flex items-center justify-between">
+          <span class="text-2xl font-semibold text-indigo-600">$499.99</span>
+          <button class="bg-indigo-500 hover:bg-indigo-600 text-white font-bold py-3 px-6 rounded-lg transition duration-300">
+            Buy Now
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="text-center md:text-left max-w-lg">
+      <h1 class="text-5xl font-extrabold mb-6 tracking-tight">Experience Next-Gen Tech</h1>
+      <p class="text-lg text-indigo-200 mb-6">Innovative gadgets that elevate your lifestyle. Shop the latest tech now.</p>
+      <a href="#products" class="inline-block bg-indigo-400 hover:bg-indigo-500 text-gray-900 font-bold py-3 px-6 rounded-lg transition">Explore Products</a>
+    </div>
+  </section>
+
+  <!-- ABOUT / FEATURE SECTION -->
+  <section id="about" class="py-16 px-6 text-center max-w-5xl mx-auto">
+    <h2 class="text-4xl font-bold mb-8 text-white">Why Choose UltraGadget?</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-gray-200">
+      <div class="bg-gray-800 bg-opacity-50 rounded-xl p-6 shadow-lg">
+        <h3 class="text-2xl font-semibold mb-2">Innovative Design</h3>
+        <p>Modern, sleek, and ergonomically designed gadgets that fit your lifestyle.</p>
+      </div>
+      <div class="bg-gray-800 bg-opacity-50 rounded-xl p-6 shadow-lg">
+        <h3 class="text-2xl font-semibold mb-2">Cutting-edge Technology</h3>
+        <p>State-of-the-art performance and features to keep you ahead of the curve.</p>
+      </div>
+      <div class="bg-gray-800 bg-opacity-50 rounded-xl p-6 shadow-lg">
+        <h3 class="text-2xl font-semibold mb-2">Excellent Support</h3>
+        <p>We provide top-tier customer service and support to all our clients.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="bg-gray-900 mt-16 py-8 text-center text-indigo-300">
+    <p class="mb-2">Contact us: <span class="text-white">support@ultragadget.com</span></p>
+    <p class="mb-2">© 2025 UltraGadget Co. All rights reserved.</p>
+    <p class="italic text-indigo-400 mt-2">"Experience innovation, feel the future."</p>
+  </footer>
+
 </body>
 </html>
